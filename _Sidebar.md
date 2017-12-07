@@ -1,0 +1,1 @@
+[NuGet](https://www.nuget.org/packages/Anvyl.JsonLocalizer/)
